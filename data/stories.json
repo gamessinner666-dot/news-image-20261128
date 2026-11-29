@@ -1,0 +1,566 @@
+{
+  "dateLabel": "Saturday 28 November 2026",
+  "deck": "Mining-depot blast kills 10 at Afghan school · Taiwan's DPP doubles local map as KMT holds Taipei · Ukraine strikes deep Russian oil hubs as raids kill at least 9",
+  "kpis": [
+    {
+      "value": "10 / 110",
+      "region": "SA",
+      "label": "Killed & wounded in Kunar, Afghanistan school mining-depot blast"
+    },
+    {
+      "value": "62.0%",
+      "region": "EA",
+      "label": "Taiwan \"Yes\" vote (7.43M) overturning nuclear-free homeland policy"
+    },
+    {
+      "value": "$13.1B",
+      "region": "NA",
+      "label": "Record U.S. Black Friday online spend (+11% YoY; store visits −2.2%)"
+    },
+    {
+      "value": "18–3",
+      "region": "LA",
+      "label": "UN sea tribunal vote rejecting Argentina's Falklands oil halt bid"
+    },
+    {
+      "value": ">50%",
+      "region": "GL",
+      "label": "Single-day plunge in Trump-backed WLFI token as USD1 slips to $0.94"
+    }
+  ],
+  "timeline": [
+    { "time": "00:00", "event": "Taiwan polls open" },
+    { "time": "05:30", "event": "Kunar blast & drone wave" },
+    { "time": "06:30", "event": "Marsa Virgo boarded" },
+    { "time": "07:00", "event": "Victoria closes / Algeria opens" },
+    { "time": "11:30", "event": "UK DWP cyber confirmed" },
+    { "time": "13:30", "event": "100th Macy's Parade" },
+    { "time": "17:30", "event": "LA M5.0 quake" },
+    { "time": "21:45", "event": "Palmeiras wins Libertadores" }
+  ],
+  "dateCheck": {
+    "prevDay": "Excluded Fri 27 Nov: OCC closes Indiana's United Fidelity Bank ($5.9B); WHO global measles report (72K low); CENTCOM disables Pacific Archer; NZ coalition loses majority; Gaza MSF clinic strike late Fri.",
+    "nextDay": "Excluded Sun 29 Nov: Spain snap general election; Australia Cross of Valour for Bondi hero; F1 Qatar GP race & Rugby Nations final; SpaceX USSF-380 scrub (01:43 UTC); CAS restores Senegal AFCON; Auburn–Alabama."
+  },
+  "stories": [
+    {
+      "id": 1,
+      "tier": "hero",
+      "region": "SA",
+      "field": "Disasters",
+      "epistemic": "CONFIRMED",
+      "location": "ASADABAD, AFGHANISTAN",
+      "dateline": "ASADABAD",
+      "coords": [71.1, 34.9],
+      "headline": "Mining-depot blast hits Afghan school, killing 10 and wounding 110",
+      "summary": "An explosion at an adjacent mining-explosives depot hit a primary and middle school outside Asadabad in Kunar province; most casualties were children, with officials blaming poor safety precautions (AP · Guardian).",
+      "why": "Deadly civilian disaster underscores lax hazardous-storage controls near schools."
+    },
+    {
+      "id": 2,
+      "tier": "hero",
+      "region": "EA",
+      "field": "Politics",
+      "epistemic": "OFFICIAL",
+      "location": "TAIPEI, TAIWAN",
+      "dateline": "TAIPEI",
+      "coords": [121.5, 25.0],
+      "headline": "Taiwan's DPP doubles local map to 10 as KMT holds Taipei",
+      "summary": "Across 22 city and county races, the ruling DPP flipped Taichung after eight years to win 10 seats (up from 5), while the opposition KMT won 11—keeping Taipei 53.7% to 45.7%—and an independent took Hsinchu (CNA · AP).",
+      "why": "Midterm rebound reshapes Taiwan's domestic balance ahead of the 2028 presidential race."
+    },
+    {
+      "id": 3,
+      "tier": "hero",
+      "region": "EU",
+      "field": "Conflict",
+      "epistemic": "CONFIRMED",
+      "location": "KYIV / ROSTOV, UKRAINE–RUSSIA",
+      "dateline": "KYIV / ROSTOV",
+      "coords": [33.5, 50.2],
+      "headline": "Ukraine hits deep Russian oil hubs as Russian strikes kill at least 9",
+      "summary": "Ukrainian drones hit the Novoshakhtinsk refinery, Samara crude hub, and a Bashkortostan station (>1,300 km inland) as Moscow claimed 1,246 drones downed; Russian raids killed at least 9 civilians in Ukraine, 7 in Nizhyn (Reuters · Guardian).",
+      "why": "Long-range winter strikes escalate pressure on both nations' energy grids and air defenses."
+    },
+    {
+      "id": 4,
+      "tier": "medium",
+      "region": "OC",
+      "field": "Politics",
+      "epistemic": "CONFIRMED",
+      "location": "MELBOURNE, AUSTRALIA",
+      "dateline": "MELBOURNE",
+      "coords": [145.0, -37.8],
+      "headline": "Coalition sweeps Victoria vote, ending 12 yrs of Labor rule",
+      "summary": "Jess Wilson (36) leads the Coalition to a 50+ seat majority in the 88-seat Assembly as outgoing Labor premier Ben Carroll loses Niddrie (ABC · Guardian)."
+    },
+    {
+      "id": 5,
+      "tier": "medium",
+      "region": "LA",
+      "field": "Courts & Law",
+      "epistemic": "OFFICIAL",
+      "location": "FALKLANDS / HAMBURG",
+      "dateline": "FALKLANDS",
+      "coords": [-59.5, -51.8],
+      "headline": "UN sea tribunal rejects 18–3 Argentina's Falklands oil halt bid",
+      "summary": "ITLOS ruled it lacked jurisdiction over sovereignty to pause the UK-backed Sea Lion project; UK pledged no drilling before Mar 2027 (ITLOS · FT)."
+    },
+    {
+      "id": 6,
+      "tier": "medium",
+      "region": "SA",
+      "field": "Conflict",
+      "epistemic": "CONFIRMED",
+      "location": "MOE BYE, MYANMAR",
+      "dateline": "MOE BYE",
+      "coords": [97.0, 19.7],
+      "headline": "Junta wedding airstrike kills 21 in deadly day of raids",
+      "summary": "A double-tap military jet strike hit displaced civilians preparing a wedding in Moe Bye, part of Saturday bombings killing at least 30 (AP · Hindu)."
+    },
+    {
+      "id": 7,
+      "tier": "medium",
+      "region": "ME",
+      "field": "Politics",
+      "epistemic": "OFFICIAL",
+      "location": "JERUSALEM, ISRAEL",
+      "dateline": "JERUSALEM",
+      "coords": [35.2, 31.8],
+      "headline": "Netanyahu offers rival Eisenkot first turn in unity rotation",
+      "summary": "Caretaker PM Netanyahu invited centrist mandate-holder Gadi Eisenkot to lead first ahead of the Dec 6 deadline; Eisenkot agreed to 24-hr talks (AP · Guardian)."
+    },
+    {
+      "id": 8,
+      "tier": "medium",
+      "region": "NA",
+      "field": "Disasters",
+      "epistemic": "OFFICIAL",
+      "location": "LOS ANGELES, USA",
+      "dateline": "LOS ANGELES",
+      "coords": [-118.4, 33.9],
+      "headline": "M5.0 quake offshore Manhattan Beach jolts Southern California",
+      "summary": "The 17:30 UTC tremor and M4.5 aftershock closed Manhattan Beach pier and cracked glass at LAX, with no serious injuries reported (USGS · AP)."
+    },
+    {
+      "id": 9,
+      "tier": "medium",
+      "region": "EU",
+      "field": "Cyber & Tech",
+      "epistemic": "OFFICIAL",
+      "location": "LONDON, UK",
+      "dateline": "LONDON",
+      "coords": [-0.1, 51.5],
+      "headline": "UK DWP confirms cyberattack knocked welfare portals offline",
+      "summary": "Officials confirmed an unauthorized access attempt forced Universal Credit and State Pension portals offline; benefit payments remain unaffected (Gov.uk · Guardian)."
+    },
+    {
+      "id": 10,
+      "tier": "medium",
+      "region": "EA",
+      "field": "Health",
+      "epistemic": "OFFICIAL",
+      "location": "TOKYO, JAPAN",
+      "dateline": "TOKYO",
+      "coords": [139.7, 35.7],
+      "headline": "Japan H1 births rise for first time in 11 years to 320,458",
+      "summary": "Health Ministry figures showed births to Japanese nationals in Jan–Jun 2026 rose by 1,379 year-on-year, snapping an 11-year first-half slide (MHLW · JT)."
+    },
+    {
+      "id": 11,
+      "tier": "medium",
+      "region": "LA",
+      "field": "Climate & Env",
+      "epistemic": "CONFIRMED",
+      "location": "PIURA, PERU & ECUADOR",
+      "dateline": "PIURA",
+      "coords": [-80.6, -5.2],
+      "headline": "El Niño deluge floods northern Peru and coastal Ecuador",
+      "summary": "Single-day rain equaling up to two years' normal total overflowed rivers across Piura and coastal Ecuador; crews rescued 400 residents (AP · Andina)."
+    },
+    {
+      "id": 12,
+      "tier": "medium",
+      "region": "AF",
+      "field": "Security",
+      "epistemic": "CONFIRMED",
+      "location": "GULF OF ADEN / SOMALIA",
+      "dateline": "GULF OF ADEN",
+      "coords": [47.5, 13.0],
+      "headline": "Six Somali gunmen briefly board Marsa Virgo off Yemen",
+      "summary": "Pirates crossing from southern Yemen seized the UAE-owned ship 64 nm off Balhaf; all 19 crew locked safely in the citadel until attackers left (AP · UKMTO)."
+    },
+    {
+      "id": 13,
+      "tier": "medium",
+      "region": "NA",
+      "field": "Culture",
+      "epistemic": "OFFICIAL",
+      "location": "NEW YORK CITY, USA",
+      "dateline": "NEW YORK CITY",
+      "coords": [-74.0, 40.7],
+      "headline": "Storm-delayed 100th Macy's Parade marches under clear skies",
+      "summary": "Postponed from Thursday by a nor'easter for the first time in a century, giant balloons flew down Manhattan to Herald Square at 13:30 UTC (AP · CBS)."
+    },
+    {
+      "id": 14,
+      "tier": "brief",
+      "region": "EA",
+      "field": "Energy",
+      "epistemic": "OFFICIAL",
+      "dateline": "TAIPEI",
+      "coords": [120.7, 23.6],
+      "summary": "Voters pass Nuclear Ref. 22 by 62.0% (7.43M Yes), ending nuclear-free rule (CNA)."
+    },
+    {
+      "id": 15,
+      "tier": "brief",
+      "region": "EA",
+      "field": "Security",
+      "epistemic": "REPORTED",
+      "dateline": "TOKYO",
+      "coords": [135.5, 34.7],
+      "summary": "Japan set to add nuclear-submarine study to security plans (Jiji)."
+    },
+    {
+      "id": 16,
+      "tier": "brief",
+      "region": "NA",
+      "field": "Economy",
+      "epistemic": "CONFIRMED",
+      "dateline": "CHICAGO",
+      "coords": [-87.6, 41.9],
+      "summary": "U.S. Black Friday online sales hit $13.1B (+11% YoY); store visits −2.2% (Reuters)."
+    },
+    {
+      "id": 17,
+      "tier": "brief",
+      "region": "NA",
+      "field": "Cyber & Tech",
+      "epistemic": "REPORTED",
+      "dateline": "WASHINGTON",
+      "coords": [-77.0, 38.9],
+      "summary": "Inquiry finds Iran used illicit Starlink gear against U.S. troops (WaPo)."
+    },
+    {
+      "id": 18,
+      "tier": "brief",
+      "region": "NA",
+      "field": "Sports",
+      "epistemic": "OFFICIAL",
+      "dateline": "COLUMBUS",
+      "coords": [-83.0, 40.0],
+      "summary": "Ohio State routs Michigan 45–0, biggest margin in 122-game rivalry (Fox)."
+    },
+    {
+      "id": 19,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Politics",
+      "epistemic": "OFFICIAL",
+      "dateline": "KYIV",
+      "coords": [30.5, 50.4],
+      "summary": "Zelenskyy bans media from publishing strike damage to grid sites (Guardian)."
+    },
+    {
+      "id": 20,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Courts & Law",
+      "epistemic": "OFFICIAL",
+      "dateline": "STRASBOURG",
+      "coords": [7.7, 48.6],
+      "summary": "Ukraine signs accession law for CoE Russian aggression tribunal (UP)."
+    },
+    {
+      "id": 21,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Economy",
+      "epistemic": "REPORTED",
+      "dateline": "BRUSSELS",
+      "coords": [4.3, 50.8],
+      "summary": "EU weighs rolling over pandemic debt to break 2028–34 budget jam (FT)."
+    },
+    {
+      "id": 22,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Society",
+      "epistemic": "CONFIRMED",
+      "dateline": "TIRANA",
+      "coords": [19.8, 41.3],
+      "summary": "Independence Day anti-government protest clashes injure 35 (AP)."
+    },
+    {
+      "id": 23,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Diplomacy",
+      "epistemic": "CONFIRMED",
+      "dateline": "TBILISI",
+      "coords": [44.8, 41.7],
+      "summary": "Tens of thousands march two years after Georgia froze EU talks (AFP)."
+    },
+    {
+      "id": 24,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Migration",
+      "epistemic": "CONFIRMED",
+      "dateline": "CRETE",
+      "coords": [25.1, 35.3],
+      "summary": "Over 1,200 migrants reach Crete and Gavdos in 48h; two found dead (AP)."
+    },
+    {
+      "id": 25,
+      "tier": "brief",
+      "region": "EU",
+      "field": "Culture",
+      "epistemic": "OFFICIAL",
+      "dateline": "BRUSSELS",
+      "coords": [3.7, 51.1],
+      "summary": "40,000 m² KANAL-Centre Pompidou art museum opens to public (AFP)."
+    },
+    {
+      "id": 26,
+      "tier": "brief",
+      "region": "ME",
+      "field": "Security",
+      "epistemic": "OFFICIAL",
+      "dateline": "RIYADH",
+      "coords": [46.7, 24.7],
+      "summary": "Saudi coalition downs Houthi cruise missile toward Riyadh and south (Reuters)."
+    },
+    {
+      "id": 27,
+      "tier": "brief",
+      "region": "ME",
+      "field": "Diplomacy",
+      "epistemic": "OFFICIAL",
+      "dateline": "RAMALLAH",
+      "coords": [36.3, 32.0],
+      "summary": "Eight Western ministers urge Palestinian Authority polls in Q1 2027 (AJ)."
+    },
+    {
+      "id": 28,
+      "tier": "brief",
+      "region": "ME",
+      "field": "Energy",
+      "epistemic": "REPORTED",
+      "dateline": "VIENNA",
+      "coords": [16.4, 48.2],
+      "summary": "OPEC+ delegates agree in principle to hold Q1 2027 oil quotas (Reuters)."
+    },
+    {
+      "id": 29,
+      "tier": "brief",
+      "region": "ME",
+      "field": "Diplomacy",
+      "epistemic": "OFFICIAL",
+      "dateline": "TEHRAN",
+      "coords": [51.4, 35.7],
+      "summary": "Iranian adviser warns Iraq over border closures curbing oil smuggling (AJ)."
+    },
+    {
+      "id": 30,
+      "tier": "brief",
+      "region": "ME",
+      "field": "Sports",
+      "epistemic": "OFFICIAL",
+      "dateline": "LUSAIL",
+      "coords": [51.5, 25.3],
+      "summary": "George Russell takes Qatar GP pole (1:21.695) in Mercedes 1–2 (F1)."
+    },
+    {
+      "id": 31,
+      "tier": "brief",
+      "region": "AF",
+      "field": "Politics",
+      "epistemic": "OFFICIAL",
+      "dateline": "ALGIERS",
+      "coords": [3.0, 36.8],
+      "summary": "Algeria holds 69-province local polls; municipal turnout hits 34.5% (AJ)."
+    },
+    {
+      "id": 32,
+      "tier": "brief",
+      "region": "AF",
+      "field": "Society",
+      "epistemic": "OFFICIAL",
+      "dateline": "MIDDELDRIFT",
+      "coords": [26.9, -32.8],
+      "summary": "South Africa holds state funeral for ex-Deputy PM Mlambo-Ngcuka (SABC)."
+    },
+    {
+      "id": 33,
+      "tier": "brief",
+      "region": "AF",
+      "field": "Conflict",
+      "epistemic": "CLAIM",
+      "dateline": "OMDURMAN",
+      "coords": [32.5, 15.6],
+      "summary": "Sudan's Burhan accuses four neighbors of backing RSF as Nyon urges truce (ST)."
+    },
+    {
+      "id": 34,
+      "tier": "brief",
+      "region": "AF",
+      "field": "Energy",
+      "epistemic": "CONFIRMED",
+      "dateline": "LIVINGSTONE",
+      "coords": [25.8, -17.8],
+      "summary": "DR Congo and Zambia sign MOU advancing Copperbelt power links (ZNBC)."
+    },
+    {
+      "id": 35,
+      "tier": "brief",
+      "region": "AF",
+      "field": "Culture",
+      "epistemic": "OFFICIAL",
+      "dateline": "MARRAKECH",
+      "coords": [-8.0, 31.6],
+      "summary": "Cameroon's House of the Wind wins Étoile d'Or at Marrakech festival (MIFF)."
+    },
+    {
+      "id": 36,
+      "tier": "brief",
+      "region": "SA",
+      "field": "Politics",
+      "epistemic": "CONFIRMED",
+      "dateline": "NEW DELHI",
+      "coords": [77.2, 28.6],
+      "summary": "INDIA bloc unites against 850-seat Lok Sabha delimitation bill (Hindu)."
+    },
+    {
+      "id": 37,
+      "tier": "brief",
+      "region": "SA",
+      "field": "Climate & Env",
+      "epistemic": "OFFICIAL",
+      "dateline": "BANGKOK",
+      "coords": [100.5, 13.8],
+      "summary": "Thailand bans chemical exports to Myanmar rare-earth mines over arsenic (CNA)."
+    },
+    {
+      "id": 38,
+      "tier": "brief",
+      "region": "SA",
+      "field": "Economy",
+      "epistemic": "OFFICIAL",
+      "dateline": "DA NANG",
+      "coords": [108.2, 16.1],
+      "summary": "Vietnam's Da Nang financial center signs $10B+ infrastructure pledges (VOV)."
+    },
+    {
+      "id": 39,
+      "tier": "brief",
+      "region": "SA",
+      "field": "Security",
+      "epistemic": "CONFIRMED",
+      "dateline": "DHAKA",
+      "coords": [90.4, 23.8],
+      "summary": "Bangladesh deploys 120 BGB platoons across 7 districts over Hasina return (Hindu)."
+    },
+    {
+      "id": 40,
+      "tier": "brief",
+      "region": "SA",
+      "field": "Culture",
+      "epistemic": "OFFICIAL",
+      "dateline": "GOA",
+      "coords": [73.8, 15.5],
+      "summary": "Aquí wins Golden Peacock and Rahma takes UNESCO medal at 57th IFFI (PIB)."
+    },
+    {
+      "id": 41,
+      "tier": "brief",
+      "region": "LA",
+      "field": "Sports",
+      "epistemic": "OFFICIAL",
+      "dateline": "MONTEVIDEO",
+      "coords": [-56.2, -34.9],
+      "summary": "Palmeiras edges Estudiantes 1–0 to claim fourth Copa Libertadores (FIFA)."
+    },
+    {
+      "id": 42,
+      "tier": "brief",
+      "region": "LA",
+      "field": "Transport",
+      "epistemic": "CONFIRMED",
+      "dateline": "SIGUATEPEQUE",
+      "coords": [-87.8, 14.6],
+      "summary": "Honduras CA-5 bus crash into ravine kills 9 and injures 28 (Reuters)."
+    },
+    {
+      "id": 43,
+      "tier": "brief",
+      "region": "LA",
+      "field": "Health",
+      "epistemic": "OFFICIAL",
+      "dateline": "CARACAS",
+      "coords": [-66.9, 10.5],
+      "summary": "WHO chief Tedros wraps first Venezuela visit, signs vaccine pact (EFE)."
+    },
+    {
+      "id": 44,
+      "tier": "brief",
+      "region": "LA",
+      "field": "Diplomacy",
+      "epistemic": "CONFIRMED",
+      "dateline": "MEXICO CITY",
+      "coords": [-99.1, 19.4],
+      "summary": "UN Rapporteur Albanese lands in Mexico after Costa Rica bars entry (Guardian)."
+    },
+    {
+      "id": 45,
+      "tier": "brief",
+      "region": "OC",
+      "field": "Courts & Law",
+      "epistemic": "OFFICIAL",
+      "dateline": "CANBERRA",
+      "coords": [149.1, -35.3],
+      "summary": "Australia starts A$1,500 onshore visa fee amid university backlash (Reg)."
+    },
+    {
+      "id": 46,
+      "tier": "brief",
+      "region": "OC",
+      "field": "Sports",
+      "epistemic": "OFFICIAL",
+      "dateline": "WELLINGTON",
+      "coords": [174.8, -41.3],
+      "summary": "All Blacks down England 26–8 for third in Rugby Nations Cup (Guardian)."
+    },
+    {
+      "id": 47,
+      "tier": "brief",
+      "region": "GL",
+      "field": "Markets",
+      "epistemic": "CONFIRMED",
+      "dateline": "GLOBAL MARKETS",
+      "coords": null,
+      "summary": "Trump-backed WLFI crashes >50% to ~$0.016 as USD1 slips to $0.94 (WaPo)."
+    },
+    {
+      "id": 48,
+      "tier": "brief",
+      "region": "GL",
+      "field": "Space",
+      "epistemic": "OFFICIAL",
+      "dateline": "ORBIT",
+      "coords": null,
+      "summary": "NASA and SpaceX roll out Falcon 9 and Cygnus XL (11,000 lbs cargo) to pad (NASA)."
+    },
+    {
+      "id": 49,
+      "tier": "brief",
+      "region": "GL",
+      "field": "Space",
+      "epistemic": "OFFICIAL",
+      "dateline": "TIANGONG",
+      "coords": null,
+      "summary": "Pakistan PM holds live orbital call with first Pakistani on Tiangong (PID)."
+    }
+  ]
+}
