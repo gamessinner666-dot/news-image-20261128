@@ -5,27 +5,27 @@
     {
       "value": "10 / 110",
       "region": "SA",
-      "label": "Killed & wounded in Kunar, Afghanistan school mining-depot blast"
+      "label": "Killed & wounded in Afghan school blast"
     },
     {
       "value": "62.0%",
       "region": "EA",
-      "label": "Taiwan \"Yes\" vote (7.43M) overturning nuclear-free homeland policy"
+      "label": "Taiwan votes to end nuclear-free policy"
     },
     {
       "value": "$13.1B",
       "region": "NA",
-      "label": "Record U.S. Black Friday online spend (+11% YoY; store visits −2.2%)"
+      "label": "Record U.S. Black Friday online sales (+11% YoY)"
     },
     {
       "value": "18–3",
       "region": "LA",
-      "label": "UN sea tribunal vote rejecting Argentina's Falklands oil halt bid"
+      "label": "UN sea tribunal rejects Falklands oil halt bid"
     },
     {
-      "value": ">50%",
-      "region": "GL",
-      "label": "Single-day plunge in Trump-backed WLFI token as USD1 slips to $0.94"
+      "value": "50+",
+      "region": "OC",
+      "label": "Coalition Victoria seats, ending 12 yrs of Labor"
     }
   ],
   "timeline": [
@@ -54,7 +54,7 @@
       "coords": [71.1, 34.9],
       "headline": "Mining-depot blast hits Afghan school, killing 10 and wounding 110",
       "summary": "An explosion at an adjacent mining-explosives depot hit a primary and middle school outside Asadabad in Kunar province; most casualties were children, with officials blaming poor safety precautions (AP · Guardian).",
-      "why": "Deadly civilian disaster underscores lax hazardous-storage controls near schools."
+      "why": "Deadly school blast highlights hazardous-storage lapses near homes"
     },
     {
       "id": 2,
@@ -67,7 +67,7 @@
       "coords": [121.5, 25.0],
       "headline": "Taiwan's DPP doubles local map to 10 as KMT holds Taipei",
       "summary": "Across 22 city and county races, the ruling DPP flipped Taichung after eight years to win 10 seats (up from 5), while the opposition KMT won 11—keeping Taipei 53.7% to 45.7%—and an independent took Hsinchu (CNA · AP).",
-      "why": "Midterm rebound reshapes Taiwan's domestic balance ahead of the 2028 presidential race."
+      "why": "Midterm DPP rebound reshapes balance ahead of 2028 presidential race"
     },
     {
       "id": 3,
@@ -80,7 +80,7 @@
       "coords": [33.5, 50.2],
       "headline": "Ukraine hits deep Russian oil hubs as Russian strikes kill at least 9",
       "summary": "Ukrainian drones hit the Novoshakhtinsk refinery, Samara crude hub, and a Bashkortostan station (>1,300 km inland) as Moscow claimed 1,246 drones downed; Russian raids killed at least 9 civilians in Ukraine, 7 in Nizhyn (Reuters · Guardian).",
-      "why": "Long-range winter strikes escalate pressure on both nations' energy grids and air defenses."
+      "why": "Long-range winter strikes test both nations' energy grids and defenses"
     },
     {
       "id": 4,
@@ -208,9 +208,9 @@
       "region": "EA",
       "field": "Energy",
       "epistemic": "OFFICIAL",
-      "dateline": "TAIPEI",
+      "dateline": "Taipei",
       "coords": [120.7, 23.6],
-      "summary": "Voters pass Nuclear Ref. 22 by 62.0% (7.43M Yes), ending nuclear-free rule (CNA)."
+      "summary": "Voters pass Nuclear Ref. 22 by 62.0%, ending nuclear-free rule (CNA)"
     },
     {
       "id": 15,
@@ -218,9 +218,9 @@
       "region": "EA",
       "field": "Security",
       "epistemic": "REPORTED",
-      "dateline": "TOKYO",
+      "dateline": "Tokyo",
       "coords": [135.5, 34.7],
-      "summary": "Japan set to add nuclear-submarine study to security plans (Jiji)."
+      "summary": "Japan set to add nuclear-sub study to security plans (Jiji)"
     },
     {
       "id": 16,
@@ -228,9 +228,9 @@
       "region": "NA",
       "field": "Economy",
       "epistemic": "CONFIRMED",
-      "dateline": "CHICAGO",
+      "dateline": "Chicago",
       "coords": [-87.6, 41.9],
-      "summary": "U.S. Black Friday online sales hit $13.1B (+11% YoY); store visits −2.2% (Reuters)."
+      "summary": "U.S. Black Friday online spend hits $13.1B (+11%); store visits −2.2%"
     },
     {
       "id": 17,
@@ -238,9 +238,9 @@
       "region": "NA",
       "field": "Cyber & Tech",
       "epistemic": "REPORTED",
-      "dateline": "WASHINGTON",
+      "dateline": "Washington",
       "coords": [-77.0, 38.9],
-      "summary": "Inquiry finds Iran used illicit Starlink gear against U.S. troops (WaPo)."
+      "summary": "Inquiry finds Iran used illicit Starlink vs U.S. troops (WaPo)"
     },
     {
       "id": 18,
@@ -248,9 +248,9 @@
       "region": "NA",
       "field": "Sports",
       "epistemic": "OFFICIAL",
-      "dateline": "COLUMBUS",
+      "dateline": "Columbus",
       "coords": [-83.0, 40.0],
-      "summary": "Ohio State routs Michigan 45–0, biggest margin in 122-game rivalry (Fox)."
+      "summary": "Ohio State routs Michigan 45–0, record margin in 122-game series (Fox)"
     },
     {
       "id": 19,
@@ -258,9 +258,9 @@
       "region": "EU",
       "field": "Politics",
       "epistemic": "OFFICIAL",
-      "dateline": "KYIV",
+      "dateline": "Kyiv",
       "coords": [30.5, 50.4],
-      "summary": "Zelenskyy bans media from publishing strike damage to grid sites (Guardian)."
+      "summary": "Zelenskyy bars media from reporting grid strike damage (Guardian)"
     },
     {
       "id": 20,
@@ -268,9 +268,9 @@
       "region": "EU",
       "field": "Courts & Law",
       "epistemic": "OFFICIAL",
-      "dateline": "STRASBOURG",
+      "dateline": "Strasbourg",
       "coords": [7.7, 48.6],
-      "summary": "Ukraine signs accession law for CoE Russian aggression tribunal (UP)."
+      "summary": "Ukraine signs accession law for CoE aggression tribunal (UP)"
     },
     {
       "id": 21,
@@ -278,9 +278,9 @@
       "region": "EU",
       "field": "Economy",
       "epistemic": "REPORTED",
-      "dateline": "BRUSSELS",
+      "dateline": "Brussels",
       "coords": [4.3, 50.8],
-      "summary": "EU weighs rolling over pandemic debt to break 2028–34 budget jam (FT)."
+      "summary": "EU weighs rolling pandemic debt to break 2028–34 budget jam (FT)"
     },
     {
       "id": 22,
@@ -288,9 +288,9 @@
       "region": "EU",
       "field": "Society",
       "epistemic": "CONFIRMED",
-      "dateline": "TIRANA",
+      "dateline": "Tirana",
       "coords": [19.8, 41.3],
-      "summary": "Independence Day anti-government protest clashes injure 35 (AP)."
+      "summary": "Independence Day anti-government protest clashes injure 35 (AP)"
     },
     {
       "id": 23,
@@ -298,9 +298,9 @@
       "region": "EU",
       "field": "Diplomacy",
       "epistemic": "CONFIRMED",
-      "dateline": "TBILISI",
+      "dateline": "Tbilisi",
       "coords": [44.8, 41.7],
-      "summary": "Tens of thousands march two years after Georgia froze EU talks (AFP)."
+      "summary": "Tens of thousands march 2 yrs after Georgia froze EU talks (AFP)"
     },
     {
       "id": 24,
@@ -308,9 +308,9 @@
       "region": "EU",
       "field": "Migration",
       "epistemic": "CONFIRMED",
-      "dateline": "CRETE",
+      "dateline": "Crete",
       "coords": [25.1, 35.3],
-      "summary": "Over 1,200 migrants reach Crete and Gavdos in 48h; two found dead (AP)."
+      "summary": "Over 1,200 migrants reach Crete & Gavdos in 48h; 2 dead (AP)"
     },
     {
       "id": 25,
@@ -318,9 +318,9 @@
       "region": "EU",
       "field": "Culture",
       "epistemic": "OFFICIAL",
-      "dateline": "BRUSSELS",
+      "dateline": "Brussels",
       "coords": [3.7, 51.1],
-      "summary": "40,000 m² KANAL-Centre Pompidou art museum opens to public (AFP)."
+      "summary": "40,000 m² KANAL-Centre Pompidou museum opens to public (AFP)"
     },
     {
       "id": 26,
@@ -328,9 +328,9 @@
       "region": "ME",
       "field": "Security",
       "epistemic": "OFFICIAL",
-      "dateline": "RIYADH",
+      "dateline": "Riyadh",
       "coords": [46.7, 24.7],
-      "summary": "Saudi coalition downs Houthi cruise missile toward Riyadh and south (Reuters)."
+      "summary": "Saudi coalition downs Houthi cruise missile toward Riyadh (Reuters)"
     },
     {
       "id": 27,
@@ -338,9 +338,9 @@
       "region": "ME",
       "field": "Diplomacy",
       "epistemic": "OFFICIAL",
-      "dateline": "RAMALLAH",
+      "dateline": "Ramallah",
       "coords": [36.3, 32.0],
-      "summary": "Eight Western ministers urge Palestinian Authority polls in Q1 2027 (AJ)."
+      "summary": "Eight Western ministers urge Palestinian polls in Q1 2027 (AJ)"
     },
     {
       "id": 28,
@@ -348,9 +348,9 @@
       "region": "ME",
       "field": "Energy",
       "epistemic": "REPORTED",
-      "dateline": "VIENNA",
+      "dateline": "Vienna",
       "coords": [16.4, 48.2],
-      "summary": "OPEC+ delegates agree in principle to hold Q1 2027 oil quotas (Reuters)."
+      "summary": "OPEC+ delegates agree in principle to hold Q1 2027 quotas (Reuters)"
     },
     {
       "id": 29,
@@ -358,9 +358,9 @@
       "region": "ME",
       "field": "Diplomacy",
       "epistemic": "OFFICIAL",
-      "dateline": "TEHRAN",
+      "dateline": "Tehran",
       "coords": [51.4, 35.7],
-      "summary": "Iranian adviser warns Iraq over border closures curbing oil smuggling (AJ)."
+      "summary": "Iranian adviser warns Iraq over oil-smuggling border curbs (AJ)"
     },
     {
       "id": 30,
@@ -368,9 +368,9 @@
       "region": "ME",
       "field": "Sports",
       "epistemic": "OFFICIAL",
-      "dateline": "LUSAIL",
+      "dateline": "Lusail",
       "coords": [51.5, 25.3],
-      "summary": "George Russell takes Qatar GP pole (1:21.695) in Mercedes 1–2 (F1)."
+      "summary": "George Russell takes Qatar GP pole (1:21.695) in Mercedes 1–2 (F1)"
     },
     {
       "id": 31,
@@ -378,9 +378,9 @@
       "region": "AF",
       "field": "Politics",
       "epistemic": "OFFICIAL",
-      "dateline": "ALGIERS",
+      "dateline": "Algiers",
       "coords": [3.0, 36.8],
-      "summary": "Algeria holds 69-province local polls; municipal turnout hits 34.5% (AJ)."
+      "summary": "Algeria holds 69-province local polls; municipal turnout 34.5% (AJ)"
     },
     {
       "id": 32,
@@ -388,9 +388,9 @@
       "region": "AF",
       "field": "Society",
       "epistemic": "OFFICIAL",
-      "dateline": "MIDDELDRIFT",
+      "dateline": "Middeldrift",
       "coords": [26.9, -32.8],
-      "summary": "South Africa holds state funeral for ex-Deputy PM Mlambo-Ngcuka (SABC)."
+      "summary": "South Africa holds state funeral for Mlambo-Ngcuka (SABC)"
     },
     {
       "id": 33,
@@ -398,9 +398,9 @@
       "region": "AF",
       "field": "Conflict",
       "epistemic": "CLAIM",
-      "dateline": "OMDURMAN",
+      "dateline": "Omdurman",
       "coords": [32.5, 15.6],
-      "summary": "Sudan's Burhan accuses four neighbors of backing RSF as Nyon urges truce (ST)."
+      "summary": "Sudan's Burhan accuses 4 neighbors of backing RSF (ST)"
     },
     {
       "id": 34,
@@ -408,9 +408,9 @@
       "region": "AF",
       "field": "Energy",
       "epistemic": "CONFIRMED",
-      "dateline": "LIVINGSTONE",
+      "dateline": "Livingstone",
       "coords": [25.8, -17.8],
-      "summary": "DR Congo and Zambia sign MOU advancing Copperbelt power links (ZNBC)."
+      "summary": "DR Congo & Zambia sign MOU for Copperbelt grid links (ZNBC)"
     },
     {
       "id": 35,
@@ -418,9 +418,9 @@
       "region": "AF",
       "field": "Culture",
       "epistemic": "OFFICIAL",
-      "dateline": "MARRAKECH",
+      "dateline": "Marrakech",
       "coords": [-8.0, 31.6],
-      "summary": "Cameroon's House of the Wind wins Étoile d'Or at Marrakech festival (MIFF)."
+      "summary": "House of the Wind wins Étoile d'Or at Marrakech festival (MIFF)"
     },
     {
       "id": 36,
@@ -428,9 +428,9 @@
       "region": "SA",
       "field": "Politics",
       "epistemic": "CONFIRMED",
-      "dateline": "NEW DELHI",
+      "dateline": "New Delhi",
       "coords": [77.2, 28.6],
-      "summary": "INDIA bloc unites against 850-seat Lok Sabha delimitation bill (Hindu)."
+      "summary": "INDIA bloc unites against 850-seat Lok Sabha delimitation bill (Hindu)"
     },
     {
       "id": 37,
@@ -438,9 +438,9 @@
       "region": "SA",
       "field": "Climate & Env",
       "epistemic": "OFFICIAL",
-      "dateline": "BANGKOK",
+      "dateline": "Bangkok",
       "coords": [100.5, 13.8],
-      "summary": "Thailand bans chemical exports to Myanmar rare-earth mines over arsenic (CNA)."
+      "summary": "Thailand bans chemical exports to Myanmar mines over arsenic (CNA)"
     },
     {
       "id": 38,
@@ -448,9 +448,9 @@
       "region": "SA",
       "field": "Economy",
       "epistemic": "OFFICIAL",
-      "dateline": "DA NANG",
+      "dateline": "Da Nang",
       "coords": [108.2, 16.1],
-      "summary": "Vietnam's Da Nang financial center signs $10B+ infrastructure pledges (VOV)."
+      "summary": "Vietnam's Da Nang IFC signs $10B+ infrastructure pledges (VOV)"
     },
     {
       "id": 39,
@@ -458,9 +458,9 @@
       "region": "SA",
       "field": "Security",
       "epistemic": "CONFIRMED",
-      "dateline": "DHAKA",
+      "dateline": "Dhaka",
       "coords": [90.4, 23.8],
-      "summary": "Bangladesh deploys 120 BGB platoons across 7 districts over Hasina return (Hindu)."
+      "summary": "Bangladesh deploys 120 BGB platoons amid Hasina return unrest (Hindu)"
     },
     {
       "id": 40,
@@ -468,9 +468,9 @@
       "region": "SA",
       "field": "Culture",
       "epistemic": "OFFICIAL",
-      "dateline": "GOA",
+      "dateline": "Goa",
       "coords": [73.8, 15.5],
-      "summary": "Aquí wins Golden Peacock and Rahma takes UNESCO medal at 57th IFFI (PIB)."
+      "summary": "Aquí wins Golden Peacock and Rahma takes UNESCO medal at IFFI (PIB)"
     },
     {
       "id": 41,
@@ -478,9 +478,9 @@
       "region": "LA",
       "field": "Sports",
       "epistemic": "OFFICIAL",
-      "dateline": "MONTEVIDEO",
+      "dateline": "Montevideo",
       "coords": [-56.2, -34.9],
-      "summary": "Palmeiras edges Estudiantes 1–0 to claim fourth Copa Libertadores (FIFA)."
+      "summary": "Palmeiras beats Estudiantes 1–0 to win 4th Copa Libertadores (FIFA)"
     },
     {
       "id": 42,
@@ -488,9 +488,9 @@
       "region": "LA",
       "field": "Transport",
       "epistemic": "CONFIRMED",
-      "dateline": "SIGUATEPEQUE",
+      "dateline": "Siguatepeque",
       "coords": [-87.8, 14.6],
-      "summary": "Honduras CA-5 bus crash into ravine kills 9 and injures 28 (Reuters)."
+      "summary": "Honduras CA-5 bus crash into ravine kills 9, injures 28 (Reuters)"
     },
     {
       "id": 43,
@@ -498,9 +498,9 @@
       "region": "LA",
       "field": "Health",
       "epistemic": "OFFICIAL",
-      "dateline": "CARACAS",
+      "dateline": "Caracas",
       "coords": [-66.9, 10.5],
-      "summary": "WHO chief Tedros wraps first Venezuela visit, signs vaccine pact (EFE)."
+      "summary": "WHO chief Tedros wraps Venezuela trip, signs vaccine pact (EFE)"
     },
     {
       "id": 44,
@@ -508,9 +508,9 @@
       "region": "LA",
       "field": "Diplomacy",
       "epistemic": "CONFIRMED",
-      "dateline": "MEXICO CITY",
+      "dateline": "Mexico City",
       "coords": [-99.1, 19.4],
-      "summary": "UN Rapporteur Albanese lands in Mexico after Costa Rica bars entry (Guardian)."
+      "summary": "UN Rapporteur Albanese reaches Mexico after Costa Rica ban (Guardian)"
     },
     {
       "id": 45,
@@ -518,9 +518,9 @@
       "region": "OC",
       "field": "Courts & Law",
       "epistemic": "OFFICIAL",
-      "dateline": "CANBERRA",
+      "dateline": "Canberra",
       "coords": [149.1, -35.3],
-      "summary": "Australia starts A$1,500 onshore visa fee amid university backlash (Reg)."
+      "summary": "Australia starts A$1,500 onshore visa fee amid campus protest (Reg)"
     },
     {
       "id": 46,
@@ -528,9 +528,9 @@
       "region": "OC",
       "field": "Sports",
       "epistemic": "OFFICIAL",
-      "dateline": "WELLINGTON",
+      "dateline": "Wellington",
       "coords": [174.8, -41.3],
-      "summary": "All Blacks down England 26–8 for third in Rugby Nations Cup (Guardian)."
+      "summary": "All Blacks down England 26–8 for 3rd in Rugby Nations Cup (Guardian)"
     },
     {
       "id": 47,
@@ -538,9 +538,9 @@
       "region": "GL",
       "field": "Markets",
       "epistemic": "CONFIRMED",
-      "dateline": "GLOBAL MARKETS",
+      "dateline": "Global Markets",
       "coords": null,
-      "summary": "Trump-backed WLFI crashes >50% to ~$0.016 as USD1 slips to $0.94 (WaPo)."
+      "summary": "WLFI token plunges >50% to ~$0.016 as USD1 dips to $0.94 (WaPo)"
     },
     {
       "id": 48,
@@ -548,9 +548,9 @@
       "region": "GL",
       "field": "Space",
       "epistemic": "OFFICIAL",
-      "dateline": "ORBIT",
+      "dateline": "Orbit · ISS",
       "coords": null,
-      "summary": "NASA and SpaceX roll out Falcon 9 and Cygnus XL (11,000 lbs cargo) to pad (NASA)."
+      "summary": "NASA & SpaceX roll Cygnus XL (11K lbs cargo) to Cape pad (NASA)"
     },
     {
       "id": 49,
@@ -558,9 +558,9 @@
       "region": "GL",
       "field": "Space",
       "epistemic": "OFFICIAL",
-      "dateline": "TIANGONG",
+      "dateline": "Orbit · Tiangong",
       "coords": null,
-      "summary": "Pakistan PM holds live orbital call with first Pakistani on Tiangong (PID)."
+      "summary": "Pakistan PM holds live call with astronaut on Tiangong (PID)"
     }
   ]
 }
