@@ -15,7 +15,7 @@
     {
       "value": "$13.1B",
       "region": "NA",
-      "label": "Record U.S. Black Friday online sales (+11% YoY)"
+      "label": "Final U.S. Black Friday online tally (+11% YoY)"
     },
     {
       "value": "18–3",
@@ -30,7 +30,7 @@
   ],
   "timeline": [
     { "time": "00:00", "event": "Taiwan polls open" },
-    { "time": "05:30", "event": "Kunar blast & drone wave" },
+    { "time": "05:30", "event": "Asadabad school blast" },
     { "time": "06:30", "event": "Marsa Virgo boarded" },
     { "time": "07:00", "event": "Victoria closes / Algeria opens" },
     { "time": "11:30", "event": "UK DWP cyber confirmed" },
@@ -40,7 +40,7 @@
   ],
   "dateCheck": {
     "prevDay": "Excluded Fri 27 Nov: OCC closes Indiana's United Fidelity Bank ($5.9B); WHO global measles report (72K low); CENTCOM disables Pacific Archer; NZ coalition loses majority; Gaza MSF clinic strike late Fri.",
-    "nextDay": "Excluded Sun 29 Nov: Spain snap general election; Australia Cross of Valour for Bondi hero; F1 Qatar GP race & Rugby Nations final; SpaceX USSF-380 scrub (01:43 UTC); CAS restores Senegal AFCON; Auburn–Alabama."
+    "nextDay": "Excluded Sun 29 Nov: Spain snap general election; Australia Cross of Valour for Bondi hero; F1 Qatar GP race & Nations Championship final; Davis Cup final (Italy–Spain); SpaceX USSF-380 scrub (01:43 UTC)."
   },
   "stories": [
     {
@@ -66,7 +66,7 @@
       "dateline": "TAIPEI",
       "coords": [121.5, 25.0],
       "headline": "Taiwan's DPP doubles local map to 10 as KMT holds Taipei",
-      "summary": "Across 22 city and county races, the ruling DPP flipped Taichung after eight years to win 10 seats (up from 5), while the opposition KMT won 11—keeping Taipei 53.7% to 45.7%—and an independent took Hsinchu (CNA · AP).",
+      "summary": "Across 22 city and county races, the ruling DPP flipped Taichung after eight years to win 10 seats (up from 5), while the opposition KMT slipped to 11 (down 3)—keeping Taipei 53.7% to 45.7%—and an independent took Hsinchu (CNA · AP).",
       "why": "Midterm DPP rebound reshapes balance ahead of 2028 presidential race"
     },
     {
@@ -80,7 +80,7 @@
       "coords": [33.5, 50.2],
       "headline": "Ukraine hits deep Russian oil hubs as Russian strikes kill at least 9",
       "summary": "Ukrainian drones hit the Novoshakhtinsk refinery, Samara crude hub, and a Bashkortostan station (>1,300 km inland) as Moscow claimed 1,246 drones downed; Russian raids killed at least 9 civilians in Ukraine, 7 in Nizhyn (Reuters · Guardian).",
-      "why": "Long-range winter strikes test both nations' energy grids and defenses"
+      "why": "Deep winter strikes test both nations' energy grids and defenses"
     },
     {
       "id": 4,
@@ -113,9 +113,9 @@
       "field": "Conflict",
       "epistemic": "CONFIRMED",
       "location": "MOE BYE, MYANMAR",
-      "dateline": "MOE BYE",
+      "dateline": "MYANMAR",
       "coords": [97.0, 19.7],
-      "headline": "Junta wedding airstrike kills 21 in deadly day of raids",
+      "headline": "Myanmar junta wedding airstrike kills 21 in deadly raids",
       "summary": "A double-tap military jet strike hit displaced civilians preparing a wedding in Moe Bye, part of Saturday bombings killing at least 30 (AP · Hindu)."
     },
     {
@@ -128,7 +128,7 @@
       "dateline": "JERUSALEM",
       "coords": [35.2, 31.8],
       "headline": "Netanyahu offers rival Eisenkot first turn in unity rotation",
-      "summary": "Caretaker PM Netanyahu invited centrist mandate-holder Gadi Eisenkot to lead first ahead of the Dec 6 deadline; Eisenkot agreed to 24-hr talks (AP · Guardian)."
+      "summary": "Caretaker PM Netanyahu invited centrist mandate-holder Gadi Eisenkot to lead first ahead of the Dec 6 deadline; Eisenkot agreed to 24-hour talks (AP · Guardian)."
     },
     {
       "id": 8,
@@ -140,7 +140,7 @@
       "dateline": "LOS ANGELES",
       "coords": [-118.4, 33.9],
       "headline": "M5.0 quake offshore Manhattan Beach jolts Southern California",
-      "summary": "The 17:30 UTC tremor and M4.5 aftershock closed Manhattan Beach pier and cracked glass at LAX, with no serious injuries reported (USGS · AP)."
+      "summary": "The 17:30 UTC tremor—LA's strongest since 2014—and M4.5 aftershock shut Manhattan Beach pier and cracked LAX glass; no serious injuries (USGS · AP)."
     },
     {
       "id": 9,
@@ -163,8 +163,8 @@
       "location": "TOKYO, JAPAN",
       "dateline": "TOKYO",
       "coords": [139.7, 35.7],
-      "headline": "Japan H1 births rise for first time in 11 years to 320,458",
-      "summary": "Health Ministry figures showed births to Japanese nationals in Jan–Jun 2026 rose by 1,379 year-on-year, snapping an 11-year first-half slide (MHLW · JT)."
+      "headline": "Japan first-half births rise for first time in 11 years to 320,458",
+      "summary": "Health Ministry figures showed births to Japanese nationals in Jan–Jun 2026 rose by 1,379 year-on-year, snapping an 11-year slide (MHLW · Japan Times)."
     },
     {
       "id": 11,
@@ -187,7 +187,7 @@
       "location": "GULF OF ADEN / SOMALIA",
       "dateline": "GULF OF ADEN",
       "coords": [47.5, 13.0],
-      "headline": "Six Somali gunmen briefly board Marsa Virgo off Yemen",
+      "headline": "Six Somali gunmen briefly board ship Marsa Virgo off Yemen",
       "summary": "Pirates crossing from southern Yemen seized the UAE-owned ship 64 nm off Balhaf; all 19 crew locked safely in the citadel until attackers left (AP · UKMTO)."
     },
     {
@@ -230,7 +230,7 @@
       "epistemic": "CONFIRMED",
       "dateline": "Chicago",
       "coords": [-87.6, 41.9],
-      "summary": "U.S. Black Friday online spend hits $13.1B (+11%); store visits −2.2%"
+      "summary": "Final Black Friday online tally $13.1B (+11%); visits −2.2% (Reuters)"
     },
     {
       "id": 17,
@@ -240,7 +240,7 @@
       "epistemic": "REPORTED",
       "dateline": "Washington",
       "coords": [-77.0, 38.9],
-      "summary": "Inquiry finds Iran used illicit Starlink vs U.S. troops (WaPo)"
+      "summary": "Report: Iran used illicit Starlink against U.S. forces (WaPo)"
     },
     {
       "id": 18,
@@ -250,7 +250,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Columbus",
       "coords": [-83.0, 40.0],
-      "summary": "Ohio State routs Michigan 45–0, record margin in 122-game series (Fox)"
+      "summary": "Ohio State routs Michigan 45–0, OSU's largest margin in series (Fox)"
     },
     {
       "id": 19,
@@ -270,7 +270,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Strasbourg",
       "coords": [7.7, 48.6],
-      "summary": "Ukraine signs accession law for CoE aggression tribunal (UP)"
+      "summary": "Ukraine signs accession law for Europe aggression tribunal (CoE)"
     },
     {
       "id": 21,
@@ -345,12 +345,12 @@
     {
       "id": 28,
       "tier": "brief",
-      "region": "ME",
+      "region": "EU",
       "field": "Energy",
       "epistemic": "REPORTED",
       "dateline": "Vienna",
       "coords": [16.4, 48.2],
-      "summary": "OPEC+ delegates agree in principle to hold Q1 2027 quotas (Reuters)"
+      "summary": "OPEC+ delegates agree to keep Q1 2027 oil quotas (Reuters)"
     },
     {
       "id": 29,
@@ -388,9 +388,9 @@
       "region": "AF",
       "field": "Society",
       "epistemic": "OFFICIAL",
-      "dateline": "Middeldrift",
+      "dateline": "Middledrift",
       "coords": [26.9, -32.8],
-      "summary": "South Africa holds state funeral for Mlambo-Ngcuka (SABC)"
+      "summary": "South Africa holds state funeral for ex-VP Mlambo-Ngcuka (SABC)"
     },
     {
       "id": 33,
@@ -400,7 +400,7 @@
       "epistemic": "CLAIM",
       "dateline": "Omdurman",
       "coords": [32.5, 15.6],
-      "summary": "Sudan's Burhan accuses 4 neighbors of backing RSF (ST)"
+      "summary": "Sudan's Burhan accuses 4 neighbors of backing RSF (Sudan Trib.)"
     },
     {
       "id": 34,
@@ -430,7 +430,7 @@
       "epistemic": "CONFIRMED",
       "dateline": "New Delhi",
       "coords": [77.2, 28.6],
-      "summary": "INDIA bloc unites against 850-seat Lok Sabha delimitation bill (Hindu)"
+      "summary": "Opposition INDIA bloc splits over 850-seat Lok Sabha bill (Hindu)"
     },
     {
       "id": 37,
@@ -440,7 +440,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Bangkok",
       "coords": [100.5, 13.8],
-      "summary": "Thailand bans chemical exports to Myanmar mines over arsenic (CNA)"
+      "summary": "Thailand bans chemical exports to Myanmar mines (Bangkok Post)"
     },
     {
       "id": 38,
@@ -450,7 +450,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Da Nang",
       "coords": [108.2, 16.1],
-      "summary": "Vietnam's Da Nang IFC signs $10B+ infrastructure pledges (VOV)"
+      "summary": "Vietnam's Da Nang financial hub signs $10B+ pledges (VOV)"
     },
     {
       "id": 39,
@@ -460,7 +460,7 @@
       "epistemic": "CONFIRMED",
       "dateline": "Dhaka",
       "coords": [90.4, 23.8],
-      "summary": "Bangladesh deploys 120 BGB platoons amid Hasina return unrest (Hindu)"
+      "summary": "Bangladesh deploys 120 border platoons amid Hasina unrest (Hindu)"
     },
     {
       "id": 40,
@@ -480,7 +480,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Montevideo",
       "coords": [-56.2, -34.9],
-      "summary": "Palmeiras beats Estudiantes 1–0 to win 4th Copa Libertadores (FIFA)"
+      "summary": "Palmeiras beats Estudiantes 1–0 to win 4th Libertadores (CONMEBOL)"
     },
     {
       "id": 42,
@@ -510,7 +510,7 @@
       "epistemic": "CONFIRMED",
       "dateline": "Mexico City",
       "coords": [-99.1, 19.4],
-      "summary": "UN Rapporteur Albanese reaches Mexico after Costa Rica ban (Guardian)"
+      "summary": "UN envoy Albanese reaches Mexico after Costa Rica ban (Guardian)"
     },
     {
       "id": 45,
@@ -520,7 +520,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Canberra",
       "coords": [149.1, -35.3],
-      "summary": "Australia starts A$1,500 onshore visa fee amid campus protest (Reg)"
+      "summary": "Australia starts A$1,500 onshore visa fee amid university pushback (ABC)"
     },
     {
       "id": 46,
@@ -528,9 +528,9 @@
       "region": "OC",
       "field": "Sports",
       "epistemic": "OFFICIAL",
-      "dateline": "Wellington",
+      "dateline": "New Zealand",
       "coords": [174.8, -41.3],
-      "summary": "All Blacks down England 26–8 for 3rd in Rugby Nations Cup (Guardian)"
+      "summary": "All Blacks beat England 26–8 in London for Nations 3rd (Guardian)"
     },
     {
       "id": 47,
@@ -540,7 +540,7 @@
       "epistemic": "CONFIRMED",
       "dateline": "Global Markets",
       "coords": null,
-      "summary": "WLFI token plunges >50% to ~$0.016 as USD1 dips to $0.94 (WaPo)"
+      "summary": "Trump-linked WLFI drops >50% to $0.016; USD1 hits $0.94 (WaPo)"
     },
     {
       "id": 48,
@@ -548,9 +548,9 @@
       "region": "GL",
       "field": "Space",
       "epistemic": "OFFICIAL",
-      "dateline": "Orbit · ISS",
+      "dateline": "ISS · Cape Pad",
       "coords": null,
-      "summary": "NASA & SpaceX roll Cygnus XL (11K lbs cargo) to Cape pad (NASA)"
+      "summary": "NASA & SpaceX roll Cygnus XL (11K lbs cargo) to pad (NASA)"
     },
     {
       "id": 49,
@@ -560,7 +560,7 @@
       "epistemic": "OFFICIAL",
       "dateline": "Orbit · Tiangong",
       "coords": null,
-      "summary": "Pakistan PM holds live call with astronaut on Tiangong (PID)"
+      "summary": "PM Sharif calls 1st Pakistani astronaut on Tiangong (AP)"
     }
   ]
 }
