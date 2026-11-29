@@ -17,7 +17,9 @@ interface Story {
   dateline: string;
   coords: [number, number] | null;
   headline?: string;
+  leadStat?: string;
   summary: string;
+  source?: string;
   why?: string;
 }
 
@@ -66,7 +68,13 @@ function esc(s: string): string {
     .replaceAll('"', '&quot;');
 }
 
-function project(lon: number, lat: number, w = 332, h = 136): [number, number] {
+function formatBriefSummary(summary: string): string {
+  const m = summary.match(/^(.*?)(\s*\([^)]+\))$/);
+  if (!m) return esc(summary);
+  return `${esc(m[1])}<span style="color:#64748B;font-size:8.2px;">${esc(m[2])}</span>`;
+}
+
+function project(lon: number, lat: number, w = 302, h = 140): [number, number] {
   const lonMin = -170;
   const lonMax = 185;
   const latMax = 76;
@@ -76,7 +84,7 @@ function project(lon: number, lat: number, w = 332, h = 136): [number, number] {
   return [Number(x.toFixed(1)), Number(y.toFixed(1))];
 }
 
-function polyPath(coords: [number, number][], w = 332, h = 136): string {
+function polyPath(coords: [number, number][], w = 302, h = 140): string {
   return (
     coords
       .map(([lon, lat], idx) => {
@@ -101,6 +109,9 @@ function assertInvariants(data: BroadsheetData): {
   const n = stories.length;
   if (n !== 35) {
     throw new Error(`Expected 35 stories, got ${n}`);
+  }
+  if (data.kpis.length !== 6) {
+    throw new Error(`Expected 6 KPIs, got ${data.kpis.length}`);
   }
 
   for (let i = 0; i < n; i++) {
@@ -202,8 +213,8 @@ function assertInvariants(data: BroadsheetData): {
 }
 
 function renderWorldMap(mappedPins: Story[], orbitStory: Story): string {
-  const W = 332;
-  const H = 136;
+  const W = 302;
+  const H = 140;
   const landPolys: [number, number][][] = [
     [[-166,66],[-156,71],[-132,70],[-112,72],[-95,62],[-92,57],[-79,52],[-78,61],[-65,60],[-55,51],[-64,44],[-71,41],[-76,35],[-81,25],[-83,29],[-90,29],[-97,26],[-96,19],[-88,21],[-84,15],[-78,8],[-82,8],[-92,14],[-105,20],[-112,28],[-110,23],[-111.5,24],[-114.5,31.5],[-117,32],[-124,41],[-125,49],[-136,58],[-152,60],[-162,55]],
     [[-85,22],[-75,20],[-78,22]],
@@ -247,8 +258,8 @@ function renderWorldMap(mappedPins: Story[], orbitStory: Story): string {
       const [x, y] = project(s.coords![0], s.coords![1], W, H);
       const isHero = s.tier === 'hero';
       const fill = isHero ? '#B22222' : '#1E3A5F';
-      const r = isHero ? 7.1 : 5.9;
-      const fs = isHero ? 7.6 : 6.4;
+      const r = isHero ? 7.2 : 6.1;
+      const fs = isHero ? 7.8 : 6.6;
       return `<g>
         <circle cx="${(x + 0.6).toFixed(1)}" cy="${(y + 0.8).toFixed(1)}" r="${r}" fill="#0F172A" opacity="0.28"/>
         <circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#FFFFFF" stroke-width="1.35"/>
@@ -257,10 +268,10 @@ function renderWorldMap(mappedPins: Story[], orbitStory: Story): string {
     })
     .join('\n');
 
-  const ox = 36;
-  const oy = 88;
+  const ox = 34;
+  const oy = 92;
   const orbitSvg = `<g>
-    <ellipse cx="${ox}" cy="${oy}" rx="17" ry="6.2" transform="rotate(-18 ${ox} ${oy})" fill="none" stroke="#1E3A5F" stroke-width="0.8" stroke-dasharray="2.5 1.8" opacity="0.7"/>
+    <ellipse cx="${ox}" cy="${oy}" rx="16" ry="5.8" transform="rotate(-18 ${ox} ${oy})" fill="none" stroke="#1E3A5F" stroke-width="0.85" stroke-dasharray="2.5 1.8" opacity="0.72"/>
     <circle cx="${ox + 0.6}" cy="${oy + 0.8}" r="6.1" fill="#0F172A" opacity="0.25"/>
     <circle cx="${ox}" cy="${oy}" r="6.1" fill="#1E3A5F" stroke="#FFFFFF" stroke-width="1.3"/>
     <text x="${ox}" y="${oy + 2.2}" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="6.4" font-weight="700" fill="#FFFFFF">${orbitStory.id}</text>
@@ -273,15 +284,15 @@ function renderWorldMap(mappedPins: Story[], orbitStory: Story): string {
   return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg" style="display:block;border:0.8px solid #C8BEA8;">
     <defs>
       <linearGradient id="oceanGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#DCE9F3"/>
-        <stop offset="100%" stop-color="#EAF2F8"/>
+        <stop offset="0%" stop-color="#D5E6F3"/>
+        <stop offset="100%" stop-color="#E7F1F8"/>
       </linearGradient>
     </defs>
     <rect width="${W}" height="${H}" fill="url(#oceanGrad)"/>
-    <line x1="0" y1="${eqY}" x2="${W}" y2="${eqY}" stroke="#B8CEE0" stroke-width="0.6"/>
-    <line x1="${pmX}" y1="0" x2="${pmX}" y2="${H}" stroke="#B8CEE0" stroke-width="0.55" stroke-dasharray="2 2"/>
-    ${landPolys.map((p) => `<path d="${polyPath(p, W, H)}" fill="#DDD2BC" stroke="#9C927E" stroke-width="0.55"/>`).join('\n')}
-    ${waterOverlays.map((p) => `<path d="${polyPath(p, W, H)}" fill="#E3EEF6" stroke="#A69B86" stroke-width="0.45"/>`).join('\n')}
+    <line x1="0" y1="${eqY}" x2="${W}" y2="${eqY}" stroke="#B0C9DE" stroke-width="0.6"/>
+    <line x1="${pmX}" y1="0" x2="${pmX}" y2="${H}" stroke="#B0C9DE" stroke-width="0.55" stroke-dasharray="2 2"/>
+    ${landPolys.map((p) => `<path d="${polyPath(p, W, H)}" fill="#D6C9AE" stroke="#8C806C" stroke-width="0.55"/>`).join('\n')}
+    ${waterOverlays.map((p) => `<path d="${polyPath(p, W, H)}" fill="#DCEBF6" stroke="#9C907A" stroke-width="0.45"/>`).join('\n')}
     ${pinsSvg}
     ${orbitSvg}
   </svg>`;
@@ -294,9 +305,9 @@ function renderHtml(data: BroadsheetData): string {
     .map((k, idx) => {
       const valColor = idx % 2 === 0 ? '#B22222' : '#14181F';
       const border = idx > 0 ? 'border-left:1px solid #DCD4C4;' : '';
-      return `<div style="flex:1;display:flex;align-items:center;gap:6px;padding:3px 7px;${border}min-width:0;">
+      return `<div style="flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:3.5px 8px;${border}min-width:0;">
         <div style="font-family:Georgia,serif;font-size:21.5px;font-weight:700;line-height:1;letter-spacing:-0.6px;color:${valColor};white-space:nowrap;">${esc(k.value)}</div>
-        <div style="font-size:7.65px;line-height:1.14;color:#262626;font-weight:600;">${esc(k.label)}</div>
+        <div class="nowrap-check" style="font-size:8.6px;line-height:1.15;color:#1F2937;font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;max-width:100%;">${esc(k.label)}</div>
       </div>`;
     })
     .join('');
@@ -313,18 +324,19 @@ function renderHtml(data: BroadsheetData): string {
       const regionColor = REGION_META[h.region].color;
       const ep = EPISTEMIC_STYLE[h.epistemic];
       const utcHtml = h.utc ? `<span style="color:#57534E;font-weight:600;"> · ${esc(h.utc)}</span>` : '';
+      const srcHtml = h.source ? ` <span style="color:#64748B;white-space:nowrap;">(${esc(h.source)}).</span>` : '.';
       return `<div style="flex:1;min-width:0;background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;display:flex;flex-direction:column;overflow:hidden;">
-        <div style="height:126px;overflow:hidden;">
+        <div style="height:102px;overflow:hidden;">
           ${renderHeroScene(h)}
         </div>
         <div style="padding:4.5px 7px 5px 7px;display:flex;flex-direction:column;flex:1;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;">
-            <span style="font-size:7.15px;font-weight:700;letter-spacing:0.2px;color:${regionColor};white-space:nowrap;overflow:hidden;">${esc(h.location ?? h.dateline)} · ${esc(h.field.toUpperCase())}${utcHtml}</span>
-            <span style="font-size:6.6px;font-weight:700;padding:1px 5px;background:${ep.bg};color:${ep.fg};border-radius:2px;white-space:nowrap;flex-shrink:0;">${h.epistemic}</span>
+            <span class="nowrap-check" style="font-size:7.6px;font-weight:700;letter-spacing:0.2px;color:${regionColor};white-space:nowrap;overflow:hidden;">${esc(h.location ?? h.dateline)} · ${esc(h.field.toUpperCase())}${utcHtml}</span>
+            <span style="font-size:6.8px;font-weight:700;padding:1px 5px;background:${ep.bg};color:${ep.fg};border-radius:2px;white-space:nowrap;flex-shrink:0;">${h.epistemic}</span>
           </div>
-          <div style="font-family:Georgia,serif;font-size:16.8px;font-weight:700;line-height:1.07;letter-spacing:-0.25px;color:#111111;margin-top:2px;">${esc(h.headline ?? '')}</div>
-          <div style="font-size:8.45px;line-height:1.2;color:#262626;margin-top:2.5px;">${esc(h.summary)}</div>
-          <div style="font-size:7.55px;line-height:1.15;color:#1F2937;margin-top:auto;padding-top:2.5px;border-top:0.5px solid #E6DEC8;white-space:nowrap;overflow:hidden;"><b style="color:#B22222;">WHY IT MATTERS:</b> ${esc(h.why ?? '')}</div>
+          <div style="font-family:Georgia,serif;font-size:18.6px;font-weight:700;line-height:1.05;letter-spacing:-0.3px;color:#0B0F14;margin-top:2px;">${esc(h.headline ?? '')}</div>
+          <div style="font-size:9.6px;line-height:1.19;color:#181C22;margin-top:2.5px;">${esc(h.summary)}${srcHtml}</div>
+          <div class="nowrap-check" style="font-size:8.25px;line-height:1.14;color:#1F2937;margin-top:auto;padding-top:2.5px;border-top:0.5px solid #E6DEC8;white-space:nowrap;overflow:hidden;"><b style="color:#B22222;">WHY IT MATTERS:</b> ${esc(h.why ?? '')}</div>
         </div>
       </div>`;
     })
@@ -337,17 +349,19 @@ function renderHtml(data: BroadsheetData): string {
           const regionColor = REGION_META[m.region].color;
           const ep = EPISTEMIC_STYLE[m.epistemic];
           const utcHtml = m.utc ? `<span style="color:#57534E;font-weight:600;"> · ${esc(m.utc)}</span>` : '';
+          const leadHtml = m.leadStat ? `<b style="color:#B22222;">${esc(m.leadStat)}</b> ` : '';
+          const srcHtml = m.source ? ` <span style="color:#64748B;white-space:nowrap;">(${esc(m.source)}).</span>` : '.';
           return `<div style="min-width:0;background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;overflow:hidden;display:flex;flex-direction:column;">
-            <div style="height:76px;overflow:hidden;">
+            <div style="height:60px;overflow:hidden;">
               ${renderMediumScene(m)}
             </div>
-            <div style="padding:3px 6px 4px 6px;">
+            <div style="padding:3.5px 6px 4.5px 6px;display:flex;flex-direction:column;flex:1;">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:3px;">
-                <span style="font-size:6.45px;font-weight:700;color:${regionColor};white-space:nowrap;overflow:hidden;">${esc(m.dateline)} · ${esc(m.field.toUpperCase())}${utcHtml}</span>
-                <span style="font-size:5.9px;font-weight:700;padding:0.5px 4px;background:${ep.bg};color:${ep.fg};border-radius:2px;white-space:nowrap;flex-shrink:0;">${m.epistemic}</span>
+                <span class="nowrap-check" style="font-size:7.0px;font-weight:700;color:${regionColor};white-space:nowrap;overflow:hidden;">${esc(m.dateline)} · ${esc(m.field.toUpperCase())}${utcHtml}</span>
+                <span style="font-size:6.4px;font-weight:700;padding:0.5px 4px;background:${ep.bg};color:${ep.fg};border-radius:2px;white-space:nowrap;flex-shrink:0;">${m.epistemic}</span>
               </div>
-              <div style="font-family:Georgia,serif;font-size:12.2px;font-weight:700;line-height:1.08;letter-spacing:-0.15px;color:#111111;margin-top:1.8px;">${esc(m.headline ?? '')}</div>
-              <div style="font-size:7.95px;line-height:1.17;color:#262626;margin-top:1.8px;">${esc(m.summary)}</div>
+              <div style="font-family:Georgia,serif;font-size:13.3px;font-weight:700;line-height:1.06;letter-spacing:-0.18px;color:#0B0F14;margin-top:2px;">${esc(m.headline ?? '')}</div>
+              <div style="font-size:9.05px;line-height:1.16;color:#181C22;margin-top:2px;">${leadHtml}${esc(m.summary)}${srcHtml}</div>
             </div>
           </div>`;
         })
@@ -357,14 +371,14 @@ function renderHtml(data: BroadsheetData): string {
   const renderBriefLine = (b: Story, idx: number, total: number) => {
     const tag =
       b.epistemic === 'CLAIM'
-        ? `<span style="margin-left:auto;flex-shrink:0;font-size:5.9px;font-weight:700;padding:0.5px 4px;background:#B22222;color:#FFFFFF;border-radius:2px;">CLAIM</span>`
+        ? `<span style="margin-left:auto;flex-shrink:0;font-size:6.2px;font-weight:700;padding:0.5px 4px;background:#B22222;color:#FFFFFF;border-radius:2px;">CLAIM</span>`
         : b.epistemic === 'REPORTED'
-          ? `<span style="margin-left:auto;flex-shrink:0;font-size:5.9px;font-weight:700;padding:0.5px 4px;background:#B86B14;color:#FFFFFF;border-radius:2px;">REPORTED</span>`
+          ? `<span style="margin-left:auto;flex-shrink:0;font-size:6.2px;font-weight:700;padding:0.5px 4px;background:#B86B14;color:#FFFFFF;border-radius:2px;">REPORTED</span>`
           : '';
-    const rowRule = idx < total - 1 ? 'border-bottom:0.45px dotted #E3DAC4;padding-bottom:1.8px;' : '';
-    return `<div style="display:flex;align-items:center;gap:4px;font-size:8.0px;line-height:1.15;color:#111111;white-space:nowrap;overflow:hidden;${rowRule}">
-      <span style="flex:0 0 12.5px;height:12.5px;border-radius:50%;background:#1E3A5F;color:#FFFFFF;font-size:6.5px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">${b.id}</span>
-      <span style="overflow:hidden;text-overflow:clip;min-width:0;"><b style="color:#111111;">${esc(b.dateline)}</b> ${esc(b.summary)}</span>${tag}
+    const rowRule = idx < total - 1 ? 'border-bottom:0.45px dotted #E3DAC4;padding-bottom:1.6px;' : '';
+    return `<div style="display:flex;align-items:center;gap:4.5px;font-size:8.95px;line-height:1.14;color:#0F141A;white-space:nowrap;overflow:hidden;${rowRule}">
+      <span style="flex:0 0 13.2px;height:13.2px;border-radius:50%;background:#1E3A5F;color:#FFFFFF;font-size:6.8px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">${b.id}</span>
+      <span class="nowrap-check" style="overflow:hidden;text-overflow:clip;min-width:0;flex:1;"><b style="color:#0B0F14;">${esc(b.dateline)}</b> ${formatBriefSummary(b.summary)}</span>${tag}
     </div>`;
   };
 
@@ -391,27 +405,27 @@ function renderHtml(data: BroadsheetData): string {
 </style>
 </head>
 <body>
-<div style="width:1024px;height:1024px;padding:0 14px 4px 14px;display:flex;flex-direction:column;justify-content:space-between;">
+<div id="page" style="width:1024px;height:1024px;padding:0 14px 4px 14px;display:flex;flex-direction:column;justify-content:space-between;">
   <!-- 1. Top Dark Kicker Bar -->
-  <div style="margin:0 -14px;background:#14181F;color:#FAF5EA;padding:3px 14px;display:flex;justify-content:space-between;align-items:center;font-size:8.0px;font-weight:700;letter-spacing:0.65px;">
+  <div style="margin:0 -14px;background:#14181F;color:#FAF5EA;padding:3px 14px;display:flex;justify-content:space-between;align-items:center;font-size:8.1px;font-weight:700;letter-spacing:0.6px;">
     <span>THE WORLD IN ONE DAY</span>
     <span>35 DATED STORIES · 10 REGIONS · ${fieldCounts.length} FIELDS · ALL FROM SATURDAY 28 NOVEMBER 2026</span>
   </div>
 
   <!-- 2. Bold Masthead + Deck -->
   <div style="text-align:center;border-bottom:2.5px double #14181F;padding:1px 0 3px 0;">
-    <div style="font-family:Georgia,'Times New Roman',serif;font-size:62px;font-weight:700;line-height:0.93;letter-spacing:-1.1px;color:#111111;">${esc(data.dateLabel)}</div>
+    <div style="font-family:Georgia,'Times New Roman',serif;font-size:61px;font-weight:700;line-height:0.93;letter-spacing:-1.1px;color:#111111;">${esc(data.dateLabel)}</div>
     <div style="font-family:Georgia,serif;font-style:italic;font-size:11.6px;color:#991B1B;margin-top:2px;font-weight:700;">${esc(data.deck)}</div>
   </div>
 
-  <!-- 3. 2-Tone Editorial KPI Strip -->
-  <div style="background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;display:flex;align-items:center;">
+  <!-- 3. Stacked 6-Column Editorial KPI Strip -->
+  <div style="background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;display:flex;align-items:stretch;">
     ${kpisHtml}
   </div>
 
-  <!-- 4. Light Warm-Stone UTC Timeline -->
-  <div style="background:#E6DFD1;border:0.75px solid #CEC5B3;border-radius:2px;padding:2.5px 9px;font-size:7.8px;display:flex;align-items:center;justify-content:space-between;gap:8px;">
-    <span style="color:#14181F;font-weight:800;letter-spacing:0.45px;white-space:nowrap;">SATURDAY IN UTC</span>
+  <!-- 4. Crisp UTC Timeline -->
+  <div style="background:#E6DFD1;border:0.75px solid #CEC5B3;border-radius:2px;padding:2.8px 9px;font-size:8.4px;display:flex;align-items:center;justify-content:space-between;gap:8px;">
+    <span style="color:#14181F;font-weight:800;letter-spacing:0.4px;white-space:nowrap;">SATURDAY IN UTC</span>
     <div style="display:flex;flex-wrap:nowrap;justify-content:space-between;flex:1;overflow:hidden;gap:6px;">${timelineHtml}</div>
   </div>
 
@@ -426,55 +440,52 @@ function renderHtml(data: BroadsheetData): string {
     ${renderMediumRow(mediums.slice(4, 8), 1)}
   </div>
 
-  <!-- 7. Clean 11-Pin Map + Key + HOW SURE Box beside 24 Single-Story Briefs -->
+  <!-- 7. De-Cluttered 11-Pin Map + Roomy HOW SURE Box beside Larger 9.0px Briefs -->
   <div style="display:flex;gap:8px;align-items:stretch;">
-    <div style="width:332px;flex-shrink:0;display:flex;flex-direction:column;justify-content:space-between;">
+    <div style="width:302px;flex-shrink:0;display:flex;flex-direction:column;justify-content:space-between;">
       <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px;">
-        <span style="font-size:8.2px;font-weight:700;letter-spacing:0.4px;color:#111111;">WHERE IT HAPPENED</span>
-        <span style="font-size:7.0px;color:#57534E;font-weight:600;">Pins = cards 1–11 (10 Earth + 1 Orbit)</span>
+        <span style="font-size:8.3px;font-weight:700;letter-spacing:0.35px;color:#111111;">WHERE IT HAPPENED</span>
+        <span style="font-size:7.1px;color:#57534E;font-weight:600;">Pins = cards 1–11 (10 Earth + 1 Orbit)</span>
       </div>
       ${renderWorldMap(mappedPins, orbitStory)}
-      <div style="background:#F9F6EF;border:0.75px solid #D4CEC2;border-top:none;padding:2px 5px;font-size:6.2px;line-height:1.25;color:#262626;font-weight:600;">
-        <span style="white-space:nowrap;"><b>1</b>&nbsp;Taipei</span> · <span style="white-space:nowrap;"><b>2</b>&nbsp;Kunar</span> · <span style="white-space:nowrap;"><b>3</b>&nbsp;Moscow/Kyiv</span> · <span style="white-space:nowrap;"><b>4</b>&nbsp;Melbourne</span> · <span style="white-space:nowrap;"><b>5</b>&nbsp;Moe&nbsp;Bye</span> · <span style="white-space:nowrap;"><b>6</b>&nbsp;Jerusalem</span> · <span style="white-space:nowrap;"><b>7</b>&nbsp;LA</span> · <span style="white-space:nowrap;"><b>8</b>&nbsp;Falklands</span> · <span style="white-space:nowrap;"><b>9</b>&nbsp;Montevideo</span> · <span style="white-space:nowrap;"><b>10</b>&nbsp;E.&nbsp;Cape</span> · <span style="white-space:nowrap;"><b>11</b>&nbsp;Orbit</span>
-      </div>
-      <div style="background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;padding:3px 6px;margin-top:2.5px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5px;">
-          <span style="font-size:7.3px;font-weight:800;letter-spacing:0.35px;color:#14181F;">HOW SURE</span>
-          <span style="font-size:6.4px;color:#57534E;">Red pins = Heroes 1–3 · Navy = 4–11</span>
+      <div style="background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;padding:4px 7px;margin-top:3px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2.5px;">
+          <span style="font-size:7.8px;font-weight:800;letter-spacing:0.35px;color:#14181F;">HOW SURE</span>
+          <span style="font-size:6.8px;color:#57534E;font-weight:600;">Red pins = Heroes 1–3 · Navy = 4–11</span>
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px 6px;font-size:6.75px;color:#262626;align-items:center;">
-          <div style="display:flex;align-items:center;gap:3.5px;"><span style="background:#1E3A5F;color:#FFF;font-size:5.8px;font-weight:700;padding:0.5px 4px;border-radius:2px;">OFFICIAL</span><span>Authority act / count</span></div>
-          <div style="display:flex;align-items:center;gap:3.5px;"><span style="background:#1F6B48;color:#FFF;font-size:5.8px;font-weight:700;padding:0.5px 4px;border-radius:2px;">CONFIRMED</span><span>2+ independent wires</span></div>
-          <div style="display:flex;align-items:center;gap:3.5px;"><span style="background:#B86B14;color:#FFF;font-size:5.8px;font-weight:700;padding:0.5px 4px;border-radius:2px;">REPORTED</span><span>One outlet / witnesses</span></div>
-          <div style="display:flex;align-items:center;gap:3.5px;"><span style="background:#B22222;color:#FFF;font-size:5.8px;font-weight:700;padding:0.5px 4px;border-radius:2px;">CLAIM</span><span>One side, unverified</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px 6px;font-size:7.55px;color:#1F2937;align-items:center;">
+          <div style="display:flex;align-items:center;gap:4px;"><span style="background:#1E3A5F;color:#FFF;font-size:6.4px;font-weight:700;padding:1px 4.5px;border-radius:2px;">OFFICIAL</span><span>Authority act / tally</span></div>
+          <div style="display:flex;align-items:center;gap:4px;"><span style="background:#1F6B48;color:#FFF;font-size:6.4px;font-weight:700;padding:1px 4.5px;border-radius:2px;">CONFIRMED</span><span>2+ independent wires</span></div>
+          <div style="display:flex;align-items:center;gap:4px;"><span style="background:#B86B14;color:#FFF;font-size:6.4px;font-weight:700;padding:1px 4.5px;border-radius:2px;">REPORTED</span><span>One outlet / witnesses</span></div>
+          <div style="display:flex;align-items:center;gap:4px;"><span style="background:#B22222;color:#FFF;font-size:6.4px;font-weight:700;padding:1px 4.5px;border-radius:2px;">CLAIM</span><span>One side, unverified</span></div>
         </div>
       </div>
     </div>
 
     <div style="flex:1;min-width:0;display:flex;flex-direction:column;">
       <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px;">
-        <span style="font-size:8.2px;font-weight:700;letter-spacing:0.4px;color:#111111;">ALSO ON SATURDAY 28 NOVEMBER</span>
-        <span style="font-size:7.0px;color:#57534E;font-weight:600;">24 single-story briefs · 12 + 12 across ${briefRegionCount} Earth regions</span>
+        <span style="font-size:8.3px;font-weight:700;letter-spacing:0.35px;color:#111111;">ALSO ON SATURDAY 28 NOVEMBER</span>
+        <span style="font-size:7.0px;color:#57534E;font-weight:600;">Untagged briefs = official/confirmed · 12 + 12 across ${briefRegionCount} Earth regions</span>
       </div>
-      <div style="flex:1;background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;padding:4px 7px;display:grid;grid-template-columns:1fr 1fr;gap:9px;min-width:0;">
+      <div style="flex:1;background:#FFFFFF;border:1px solid #D4CEC2;border-radius:2px;padding:4.5px 7px;display:grid;grid-template-columns:1fr 1fr;gap:9px;min-width:0;">
         <div style="display:flex;flex-direction:column;justify-content:space-between;">${leftBriefs}</div>
         <div style="display:flex;flex-direction:column;justify-content:space-between;">${rightBriefs}</div>
       </div>
     </div>
   </div>
 
-  <!-- 8. Crimson DATE CHECK Banner + Editorial Footer -->
+  <!-- 8. Bold Stacked DATE CHECK Banner + Editorial Footer -->
   <div>
-    <div style="background:#FFF8F8;border:1.3px solid #B22222;border-radius:2px;padding:2px 6px;display:flex;align-items:center;gap:7px;font-size:7.2px;line-height:1.15;color:#7F1D1D;">
-      <span style="background:#B22222;color:#FFFFFF;font-size:6.5px;font-weight:700;padding:2px 5px;border-radius:2px;white-space:nowrap;flex-shrink:0;letter-spacing:0.3px;">DATE CHECK · 28 NOV ONLY</span>
+    <div style="background:#FFF8F8;border:1.3px solid #B22222;border-radius:2px;padding:2.5px 6px;display:flex;align-items:center;gap:7px;font-size:7.65px;line-height:1.17;color:#7F1D1D;">
+      <span style="background:#B22222;color:#FFFFFF;font-size:6.7px;font-weight:800;padding:2px 6px;border-radius:2px;white-space:nowrap;flex-shrink:0;text-align:center;line-height:1.1;letter-spacing:0.35px;">DATE<br/>CHECK</span>
       <div style="min-width:0;">
         <div>${esc(data.dateCheck.prevDay)}</div>
         <div>${esc(data.dateCheck.nextDay)}</div>
       </div>
     </div>
-    <div style="display:flex;justify-content:space-between;align-items:center;font-size:6.7px;color:#4B5563;padding-top:2px;">
-      <span>All 11 scenes drawn in original vector code, not photographed · Times in UTC</span>
-      <span>Sources: Reuters, AP, AFP, Guardian, CNA, Times of Israel, WaPo, Al Jazeera, USGS, ITLOS, CONMEBOL, CMSA</span>
+    <div style="display:flex;justify-content:space-between;align-items:center;font-size:6.95px;color:#4B5563;padding-top:2px;">
+      <span>All 11 scenes drawn in original vector code, not photographed · Every item dated Sat 28 Nov 2026 (UTC)</span>
+      <span>Sources include Reuters, AP, AFP, Guardian, CNA, Times of Israel, WaPo, Al Jazeera, USGS, ITLOS, CONMEBOL, CMSA &amp; others</span>
     </div>
   </div>
 </div>
